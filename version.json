@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.91",
-  "updateDesc": "下载密码1234,版本号2.91\n新增了收藏页,搜索页长按词条标题复制词条名的功能\n现在正文搜索后打开词条可以直接跳转到搜索词出现的位置\n内置了6个开源的颜色主题详见设置页面\n将软件代码进行重构增强了稳定性和运行速度,开启简洁构建减少内存占用",
-  "downloadUrl": "https://wwbsh.lanzn.com/iUaLE3vqx2lc"
+  "versionCode": 18,
+  "versionName": "2.92",
+  "updateDesc": "下载密码1234,版本号2.92,若无法更新请卸载旧版\n将Wiki版本更新最新版\n修复了一些bug\n全部词条支持Trilium排序,若需要开启请去设置页面选择\n我饿了",
+  "downloadUrl": "https://wwbsh.lanzn.com/iadeZ3ysg5fc"
 }
