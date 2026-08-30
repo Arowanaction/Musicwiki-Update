@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.92",
-  "updateDesc": "下载密码1234,版本号2.92,若无法更新请卸载旧版\n将Wiki版本更新最新版\n修复了一些bug\n全部词条支持Trilium排序,若需要开启请去设置页面选择\n我饿了",
-  "downloadUrl": "https://wwbsh.lanzn.com/iadeZ3ysg5fc"
+  "versionCode": 19,
+  "versionName": "2.93",
+  "updateDesc": "下载密码1234,版本号2.93,本次更新需要卸载旧版\n一:现在支持多词搜索，对搜索的准确度进行提升\n二:收藏功能现已支持分组\n三:新增专注阅读模式，快速双击屏幕启用或禁用\n四:设置页面进行简单美化,新增更多配色\n五:全部词条页面每个分类的词条计数现在改为正确版本\n六:软件整体稳健性大幅提升，除全部词条加载外的所有功能加载速度提升",
+  "downloadUrl": "https://wwbsh.lanzn.com/ixN8h45j24qb"
 }
