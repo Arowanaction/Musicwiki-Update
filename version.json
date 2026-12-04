@@ -1,6 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "2.93",
-  "updateDesc": "下载密码1234,版本号2.93,本次更新需要卸载旧版\n一:现在支持多词搜索，对搜索的准确度进行提升\n二:收藏功能现已支持分组\n三:新增专注阅读模式，快速双击屏幕启用或禁用\n四:设置页面进行简单美化,新增更多配色\n五:全部词条页面每个分类的词条计数现在改为正确版本\n六:软件整体稳健性大幅提升，除全部词条加载外的所有功能加载速度提升",
-  "downloadUrl": "https://wwbsh.lanzn.com/iKeJ545j4u3g"
+  "versionCode": 31,
+  "versionName": "3.0.4",
+  "updateDesc": "首页新增「你知道吗」卡片（文案每日从 Gitee 拉取）；正文字体可选系统/中黑/宋体/等宽，深色主题正文可读性修复，例曲长按复制，可隐藏系统导航栏。",
+  "downloadUrl": "https://gitee.com/arowanaction/musicwikiupdate/releases/tag/v3.0.4",
+  "apkUrl": "https://fastly.jsdelivr.net/gh/Arowanaction/Musicwiki-Update@main/HyperMusik-3.0.4.apk",
+  "sha256": "796ecace025cf9c355e002e6605adb7ac693e7a3baa5f08a0c60322868a12338",
+  "size": 11554322,
+  "minSupportedVersionCode": 0
 }
