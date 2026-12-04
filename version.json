@@ -3,7 +3,7 @@
   "versionName": "3.0.4",
   "updateDesc": "首页新增「你知道吗」卡片（文案每日从 Gitee 拉取）；正文字体可选系统/中黑/宋体/等宽，深色主题正文可读性修复，例曲长按复制，可隐藏系统导航栏。",
   "downloadUrl": "https://gitee.com/arowanaction/musicwikiupdate/releases/tag/v3.0.4",
-  "apkUrl": "https://fastly.jsdelivr.net/gh/Arowanaction/Musicwiki-Update@main/HyperMusik-3.0.4.apk",
+  "apkUrl": "https://gitee.com/arowanaction/musicwikiupdate/releases/download/v3.0.4/app-release.apk",
   "sha256": "796ecace025cf9c355e002e6605adb7ac693e7a3baa5f08a0c60322868a12338",
   "size": 11554322,
   "minSupportedVersionCode": 0
